@@ -50,7 +50,7 @@ const TRANSLATIONS = {
     wizard_s2_title: "Что нужно на сайте?",
     wiz_b_social: "📱 Соцсети", wiz_b_map: "📍 Адрес и карта", wiz_b_contact: "📞 Контакты", wiz_b_hours: "🕐 Режим работы", wiz_b_gallery: "🖼 Галерея работ", wiz_b_form: "📋 Форма заявки",
     wizard_s3_title: "Доп. опции",
-    wiz_opt_urgent: "Срочно, 1 день", wiz_opt_domain: "Свой домен .kz", wiz_opt_ru: "Русский язык", wiz_opt_inc: "включено", wiz_opt_kz: "Казахский язык", wiz_opt_en: "Английский язык", wiz_total: "Итого:",
+    wiz_opt_urgent: "Срочно, 2-3 дня", wiz_opt_domain: "Свой домен .kz", wiz_opt_ru: "Русский язык", wiz_opt_inc: "включено", wiz_opt_kz: "Казахский язык", wiz_opt_en: "Английский язык", wiz_total: "Итого:",
     wizard_s4_title: "Ваши контакты", wizard_s4_name: "Ваше имя", wizard_s4_phone: "Телефон",
     wizard_prev: "Назад", wizard_next: "Далее", wizard_submit: "Отправить заявку",
     wizard_success_title: "Спасибо!", wizard_success_text: "Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время!", wizard_close: "Закрыть"
@@ -96,7 +96,7 @@ const TRANSLATIONS = {
     wizard_s2_title: "Сайтта не болуы керек?",
     wiz_b_social: "📱 Әлеуметтік желілер", wiz_b_map: "📍 Мекенжай және карта", wiz_b_contact: "📞 Байланыстар", wiz_b_hours: "🕐 Жұмыс уақыты", wiz_b_gallery: "🖼 Галерея", wiz_b_form: "📋 Өтінім формасы",
     wizard_s3_title: "Қосымша опциялар",
-    wiz_opt_urgent: "Шұғыл, 1 күн", wiz_opt_domain: "Өз .kz доменіңіз", wiz_opt_ru: "Орыс тілі", wiz_opt_inc: "қосылған", wiz_opt_kz: "Қазақ тілі", wiz_opt_en: "Ағылшын тілі", wiz_total: "Барлығы:",
+    wiz_opt_urgent: "Шұғыл, 2-3 күн", wiz_opt_domain: "Өз .kz доменіңіз", wiz_opt_ru: "Орыс тілі", wiz_opt_inc: "қосылған", wiz_opt_kz: "Қазақ тілі", wiz_opt_en: "Ағылшын тілі", wiz_total: "Барлығы:",
     wizard_s4_title: "Сіздің байланыстарыңыз", wizard_s4_name: "Атыңыз", wizard_s4_phone: "Телефон",
     wizard_prev: "Артқа", wizard_next: "Келесі", wizard_submit: "Өтінім қалдыру",
     wizard_success_title: "Рақмет!", wizard_success_text: "Өтініміңіз жіберілді. Біз жақын арада сізбен хабарласамыз!", wizard_close: "Жабу"
@@ -142,7 +142,7 @@ const TRANSLATIONS = {
     wizard_s2_title: "What do you need on the site?",
     wiz_b_social: "📱 Social Media", wiz_b_map: "📍 Address & Map", wiz_b_contact: "📞 Contacts", wiz_b_hours: "🕐 Working Hours", wiz_b_gallery: "🖼 Gallery", wiz_b_form: "📋 Contact Form",
     wizard_s3_title: "Extra options",
-    wiz_opt_urgent: "Urgent, 1 day", wiz_opt_domain: "Custom .kz domain", wiz_opt_ru: "Russian language", wiz_opt_inc: "included", wiz_opt_kz: "Kazakh language", wiz_opt_en: "English language", wiz_total: "Total:",
+    wiz_opt_urgent: "Urgent, 2-3 days", wiz_opt_domain: "Custom .kz domain", wiz_opt_ru: "Russian language", wiz_opt_inc: "included", wiz_opt_kz: "Kazakh language", wiz_opt_en: "English language", wiz_total: "Total:",
     wizard_s4_title: "Your contacts", wizard_s4_name: "Your name", wizard_s4_phone: "Phone",
     wizard_prev: "Back", wizard_next: "Next", wizard_submit: "Submit request",
     wizard_success_title: "Thank you!", wizard_success_text: "Your request has been sent. We will contact you shortly!", wizard_close: "Close"
@@ -489,7 +489,7 @@ function prevStep(step) {
 
 function calcTotal() {
     let total = 60000;
-    if (document.getElementById('opt_urgent').checked) total += 20000;
+    if (document.getElementById('opt_urgent').checked) total += 10000;
     if (document.getElementById('opt_domain').checked) total += 10000;
     if (document.getElementById('opt_lang_kz').checked) total += 5000;
     if (document.getElementById('opt_lang_en').checked) total += 5000;
@@ -534,7 +534,7 @@ function submitWizard() {
     let blocks = [];
     document.querySelectorAll('#wizard-step-2 input[type="checkbox"]:checked').forEach(cb => blocks.push(cb.value));
     
-    const urgent = document.getElementById('opt_urgent').checked ? '1 день (+20 000 ₸)' : 'обычно';
+    const urgent = document.getElementById('opt_urgent').checked ? '2-3 дня (+10 000 ₸)' : 'обычно';
     const domain = document.getElementById('opt_domain').checked ? 'свой .kz (+10 000 ₸)' : 'субдомен';
     
     let langs = ['RU'];
