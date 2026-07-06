@@ -535,6 +535,14 @@ img {
     font-weight: var(--fw-regular);
 }
 
+.pricing-sub {
+    display: block;
+    font-size: 1rem;
+    color: var(--clr-text);
+    font-weight: var(--fw-regular);
+    margin-top: 8px;
+}
+
 .pricing-features {
     margin-bottom: 40px;
     flex-grow: 1;
@@ -1097,6 +1105,78 @@ img {
     grid-template-columns: 1fr 1fr;
     gap: 15px;
     margin-bottom: 30px;
+}
+
+.niche-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.niche-card {
+    position: relative;
+    cursor: pointer;
+    background: var(--clr-navy-lighter);
+    border: 1px solid var(--clr-border);
+    border-radius: 10px;
+    padding: 14px;
+    transition: var(--transition);
+    user-select: none;
+    display: block;
+}
+
+.niche-card input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.niche-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    color: var(--clr-text);
+}
+
+.niche-card-content span {
+    font-size: 0.85rem;
+    font-weight: var(--fw-medium);
+}
+
+.niche-card-content .lucide-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--clr-text-dark);
+    transition: var(--transition);
+}
+
+.niche-card:hover {
+    border-color: rgba(232, 98, 42, 0.4);
+    background: rgba(232, 98, 42, 0.05);
+}
+
+.niche-card input[type="radio"]:checked + .niche-card-content {
+    color: var(--clr-white);
+}
+
+.niche-card input[type="radio"]:checked + .niche-card-content .lucide-icon {
+    color: var(--clr-accent);
+}
+
+.niche-card:has(input[type="radio"]:checked) {
+    border-color: var(--clr-accent);
+    background: rgba(232, 98, 42, 0.1);
+    box-shadow: 0 0 10px rgba(232, 98, 42, 0.15);
+}
+
+@media (max-width: 480px) {
+    .niche-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 .custom-checkbox {

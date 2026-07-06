@@ -19,7 +19,7 @@ const TRANSLATIONS = {
     step2_title: "Разработка", step2_desc: "Мы создаем современный дизайн, пишем тексты и программируем сайт с учетом всех требований.",
     step3_title: "Запуск", step3_desc: "Тестируем и запускаем ваш новый сайт. Теперь он готов приносить вам новых клиентов!",
     pricing_title: "Прозрачные тарифы", pricing_subtitle: "Выберите подходящий формат сотрудничества",
-    dev_title: "Разработка", dev_price_prefix: "от ", dev_price_sub: "₸ единоразово • от 3 дней",
+    dev_title: "Разработка", dev_price_prefix: "от ", dev_price_sub: "единоразово • от 3 дней",
     dev_f1: "Индивидуальный дизайн", dev_f2: "Адаптация под смартфоны", dev_f3: "Базовая SEO-оптимизация", dev_f4: "Форма заявки от клиентов", dev_f5: "Интеграция соцсетей (Instagram, WhatsApp)",
     dev_btn: "Заказать сайт",
     sup_title: "Поддержка", sup_price_sub: "после запуска сайта", sup_note: "Всё включено: хостинг, поддержка, правки",
@@ -46,11 +46,11 @@ const TRANSLATIONS = {
     nav_build_site: "Собрать сайт", hero_build_site: "Собрать свой сайт",
     wizard_title: "Собрать свой сайт",
     wizard_s1_title: "О бизнесе", wizard_s1_name: "Название компании/бренда", wizard_s1_niche: "Ниша бизнеса", wizard_s1_city: "Город",
-    wiz_niche_1: "Салон красоты", wiz_niche_2: "Барбершоп", wiz_niche_3: "Кафе", wiz_niche_4: "Другое",
+    wiz_niche_1: "Автошкола", wiz_niche_2: "Курсы английского", wiz_niche_3: "Шиномонтаж", wiz_niche_4: "Автосервис", wiz_niche_5: "Барбершоп", wiz_niche_6: "Другое",
     wizard_s2_title: "Что нужно на сайте?",
     wiz_b_social: "Соцсети", wiz_b_map: "Адрес и карта", wiz_b_contact: "Контакты", wiz_b_hours: "Режим работы", wiz_b_gallery: "Галерея работ", wiz_b_form: "Форма заявки",
     wizard_s3_title: "Доп. опции",
-    wiz_opt_urgent: "Срочно, 2-3 дня", wiz_opt_domain: "Свой домен .kz", wiz_opt_ru: "Русский язык", wiz_opt_inc: "включено", wiz_opt_kz: "Казахский язык", wiz_opt_en: "Английский язык", wiz_total: "Итого:",
+    wiz_opt_urgent: "Срочно, 2-3 дня", wiz_opt_domain: "Свой домен .kz", wiz_opt_ru: "3 языка (RU/KZ/EN)", wiz_opt_inc: "включено", wiz_total: "Итого:",
     wizard_s4_title: "Ваши контакты", wizard_s4_name: "Ваше имя", wizard_s4_phone: "Телефон",
     wizard_prev: "Назад", wizard_next: "Далее", wizard_submit: "Отправить заявку",
     wizard_success_title: "Спасибо!", wizard_success_text: "Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время!", wizard_close: "Закрыть"
@@ -65,7 +65,7 @@ const TRANSLATIONS = {
     step2_title: "Әзірлеу", step2_desc: "Біз заманауи дизайн жасаймыз, мәтіндер жазамыз және барлық талаптарды ескере отырып сайт бағдарламалаймыз.",
     step3_title: "Іске қосу", step3_desc: "Жаңа сайтыңызды тестілеп, іске қосамыз. Енді ол сізге жаңа клиенттер әкелуге дайын!",
     pricing_title: "Ашық тарифтер", pricing_subtitle: "Ынтымақтастықтың қолайлы форматын таңдаңыз",
-    dev_title: "Әзірлеу", dev_price_prefix: "бастап ", dev_price_sub: "₸ бір рет • 3 күннен бастап",
+    dev_title: "Әзірлеу", dev_price_prefix: "бастап ", dev_price_sub: "бір рет • 3 күннен бастап",
     dev_f1: "Жеке дизайн", dev_f2: "Смартфондарға бейімдеу", dev_f3: "Базалық SEO-оңтайландыру", dev_f4: "Клиенттерден өтінім формасы", dev_f5: "Әлеуметтік желілер интеграциясы (Instagram, WhatsApp)",
     dev_btn: "Сайт тапсырыс беру",
     sup_title: "Қолдау", sup_price_sub: "сайт іске қосылғаннан кейін", sup_note: "Барлығы кіреді: хостинг, қолдау, түзетулер",
@@ -92,11 +92,11 @@ const TRANSLATIONS = {
     nav_build_site: "Сайт жинау", hero_build_site: "Өз сайтыңызды жинау",
     wizard_title: "Өз сайтыңызды жинау",
     wizard_s1_title: "Бизнес туралы", wizard_s1_name: "Компания/бренд атауы", wizard_s1_niche: "Бизнес нишасы", wizard_s1_city: "Қала",
-    wiz_niche_1: "Сұлулық салоны", wiz_niche_2: "Шаштараз", wiz_niche_3: "Кафе", wiz_niche_4: "Басқа",
+    wiz_niche_1: "Автомектеп", wiz_niche_2: "Ағылшын тілі курстары", wiz_niche_3: "Шина монтаждау", wiz_niche_4: "Автосервис", wiz_niche_5: "Барбершоп", wiz_niche_6: "Басқа",
     wizard_s2_title: "Сайтта не болуы керек?",
     wiz_b_social: "Әлеуметтік желілер", wiz_b_map: "Мекенжай және карта", wiz_b_contact: "Байланыстар", wiz_b_hours: "Жұмыс уақыты", wiz_b_gallery: "Галерея", wiz_b_form: "Өтінім формасы",
     wizard_s3_title: "Қосымша опциялар",
-    wiz_opt_urgent: "Шұғыл, 2-3 күн", wiz_opt_domain: "Өз .kz доменіңіз", wiz_opt_ru: "Орыс тілі", wiz_opt_inc: "қосылған", wiz_opt_kz: "Қазақ тілі", wiz_opt_en: "Ағылшын тілі", wiz_total: "Барлығы:",
+    wiz_opt_urgent: "Шұғыл, 2-3 күн", wiz_opt_domain: "Өз .kz доменіңіз", wiz_opt_ru: "3 тіл (RU/KZ/EN)", wiz_opt_inc: "қосылған", wiz_total: "Барлығы:",
     wizard_s4_title: "Сіздің байланыстарыңыз", wizard_s4_name: "Атыңыз", wizard_s4_phone: "Телефон",
     wizard_prev: "Артқа", wizard_next: "Келесі", wizard_submit: "Өтінім қалдыру",
     wizard_success_title: "Рақмет!", wizard_success_text: "Өтініміңіз жіберілді. Біз жақын арада сізбен хабарласамыз!", wizard_close: "Жабу"
@@ -111,7 +111,7 @@ const TRANSLATIONS = {
     step2_title: "Development", step2_desc: "We create a modern design, write copy, and build the site according to all your requirements.",
     step3_title: "Launch", step3_desc: "We test and launch your new website. It's ready to bring you new clients!",
     pricing_title: "Transparent pricing", pricing_subtitle: "Choose the right format of cooperation",
-    dev_title: "Development", dev_price_prefix: "from ", dev_price_sub: "₸ one-time • from 3 days",
+    dev_title: "Development", dev_price_prefix: "from ", dev_price_sub: "one-time • from 3 days",
     dev_f1: "Custom design", dev_f2: "Mobile responsive", dev_f3: "Basic SEO optimization", dev_f4: "Client request form", dev_f5: "Social media integration (Instagram, WhatsApp)",
     dev_btn: "Order a website",
     sup_title: "Support", sup_price_sub: "after launch", sup_note: "All included: hosting, support, edits",
@@ -138,11 +138,11 @@ const TRANSLATIONS = {
     nav_build_site: "Build site", hero_build_site: "Build your website",
     wizard_title: "Build your website",
     wizard_s1_title: "About business", wizard_s1_name: "Company/brand name", wizard_s1_niche: "Business niche", wizard_s1_city: "City",
-    wiz_niche_1: "Beauty salon", wiz_niche_2: "Barbershop", wiz_niche_3: "Cafe", wiz_niche_4: "Other",
+    wiz_niche_1: "Driving School", wiz_niche_2: "English Courses", wiz_niche_3: "Tire Fitting", wiz_niche_4: "Car Service", wiz_niche_5: "Barbershop", wiz_niche_6: "Other",
     wizard_s2_title: "What do you need on the site?",
     wiz_b_social: "Social Media", wiz_b_map: "Address & Map", wiz_b_contact: "Contacts", wiz_b_hours: "Working Hours", wiz_b_gallery: "Gallery", wiz_b_form: "Contact Form",
     wizard_s3_title: "Extra options",
-    wiz_opt_urgent: "Urgent, 2-3 days", wiz_opt_domain: "Custom .kz domain", wiz_opt_ru: "Russian language", wiz_opt_inc: "included", wiz_opt_kz: "Kazakh language", wiz_opt_en: "English language", wiz_total: "Total:",
+    wiz_opt_urgent: "Urgent, 2-3 days", wiz_opt_domain: "Custom .kz domain", wiz_opt_ru: "3 languages (RU/KZ/EN)", wiz_opt_inc: "included", wiz_total: "Total:",
     wizard_s4_title: "Your contacts", wizard_s4_name: "Your name", wizard_s4_phone: "Phone",
     wizard_prev: "Back", wizard_next: "Next", wizard_submit: "Submit request",
     wizard_success_title: "Thank you!", wizard_success_text: "Your request has been sent. We will contact you shortly!", wizard_close: "Close"
@@ -441,10 +441,10 @@ function openWizard() {
     document.getElementById('wiz_name').value = '';
     document.getElementById('wiz_phone').value = '';
     document.querySelectorAll('#wizard-step-2 input[type="checkbox"]').forEach(cb => cb.checked = false);
+    const firstNiche = document.querySelector('input[name="wiz_niche_val"]');
+    if (firstNiche) firstNiche.checked = true;
     document.getElementById('opt_urgent').checked = false;
     document.getElementById('opt_domain').checked = false;
-    document.getElementById('opt_lang_kz').checked = false;
-    document.getElementById('opt_lang_en').checked = false;
     calcTotal();
     
     // hide success, show step 1
@@ -493,15 +493,14 @@ function calcTotal() {
     let total = 60000;
     if (document.getElementById('opt_urgent').checked) total += 10000;
     if (document.getElementById('opt_domain').checked) total += 10000;
-    if (document.getElementById('opt_lang_kz').checked) total += 5000;
-    if (document.getElementById('opt_lang_en').checked) total += 5000;
     
     document.getElementById('live_total').textContent = total.toLocaleString('ru-RU');
 }
 
 function generateWizardSummary() {
     const company = document.getElementById('wiz_company').value;
-    const niche = document.getElementById('wiz_niche').options[document.getElementById('wiz_niche').selectedIndex].text;
+    const nicheInput = document.querySelector('input[name="wiz_niche_val"]:checked');
+    const niche = nicheInput ? nicheInput.parentElement.querySelector('span[data-i18n]').textContent : '';
     const city = document.getElementById('wiz_city').value;
     
     let blocks = [];
@@ -530,7 +529,8 @@ function submitWizard() {
     btn.disabled = true;
 
     const company = document.getElementById('wiz_company').value;
-    const niche = document.getElementById('wiz_niche').options[document.getElementById('wiz_niche').selectedIndex].text;
+    const nicheInput = document.querySelector('input[name="wiz_niche_val"]:checked');
+    const niche = nicheInput ? nicheInput.parentElement.querySelector('span[data-i18n]').textContent : '';
     const city = document.getElementById('wiz_city').value;
     
     let blocks = [];
@@ -539,9 +539,7 @@ function submitWizard() {
     const urgent = document.getElementById('opt_urgent').checked ? '2-3 дня (+10 000 ₸)' : 'обычно';
     const domain = document.getElementById('opt_domain').checked ? 'свой .kz (+10 000 ₸)' : 'субдомен';
     
-    let langs = ['RU'];
-    if (document.getElementById('opt_lang_kz').checked) langs.push('KZ');
-    if (document.getElementById('opt_lang_en').checked) langs.push('EN');
+    const langs = ['RU', 'KZ', 'EN'];
     
     let total = document.getElementById('live_total').textContent;
 
