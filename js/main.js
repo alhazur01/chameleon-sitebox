@@ -490,7 +490,7 @@ function prevStep(step) {
 }
 
 function calcTotal() {
-    let total = 60000;
+    let total = 59000;
     if (document.getElementById('opt_urgent').checked) total += 10000;
     if (document.getElementById('opt_domain').checked) total += 10000;
     
